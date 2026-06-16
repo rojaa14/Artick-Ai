@@ -1,0 +1,6 @@
+{
+  "name": "Arctic",
+  "description": "Arctic is a smart AI chatbot inspired by Google and You.com, providing conversational search grounding and reliable references.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
